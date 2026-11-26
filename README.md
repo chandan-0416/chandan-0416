@@ -1,39 +1,25 @@
 <h1 align="center">Hi 👋, I'm Chandan Kushwaha</h1>
-<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript, Node.js, SQL/NoSQL, Docker, AWS </h3>
+<h3 align="center">Software Engineer | React.js, Next.js, TypeScript, JavaScript(ES6+), Node.js, REST APIs, SQL/NoSQL, Git/GitHub, Docker, AWS </h3>
 
 ---
 
 ### 🚀 About Me  
-<h4> Full Stack Developer with 2+ years of hands-on experience in full-stack web development, API integrations, and application  support. Proficient in React.js, Node.js, Express.js, and TypeScript, with a strong foundation in data structures, SQL/NoSQL  databases, and cloud deployment. Adept at translating business requirements into technical solutions and optimizing  software performance. </h4>
-
-### 💼 Professional Experience
-
-#### Frontend Developer | Technoheaven Consultancy Pvt. Ltd.
-- Technologies Used:
-Next.js, React.js, JavaScript(ES6+), TypeScript, Redux, Restful APIs, Tailwind CSS, HTML5/CSS3 etc.
-- Responsibilities:
-* Implemented SSR and SSG in Next.js to support SEO-friendly travel websites.
-* Implemented code splitting and lazy loading to optimize frontend performance.
-* Developed search and filtering functionality for tour packages and destinations.
-* Ensured cross-browser compatibility and mobile responsiveness across web applications.
-* Integrated REST APIs to display tour packages, destinations, pricing, and booking information
-* Worked closely with backend developers to integrate APIs and deliver end-to-end features.
-* Participated in debugging, testing, and resolving frontend issues to improve application stability.
-* Hands-on with Git, CI/CD pipelines, Agile methodologies.
----
+<h4> Software Engineer with 2+ years of software development experience building web applications using React.js, Next.js, JavaScript, TypeScript, Node.js, REST APIs. Experienced in developing responsive user interfaces, integrating backend services, implementing reusable components, and working with MongoDB and SQL. Strong problem-solving skills with growing experience integrating LLM-powered AI features into web applications. </h4>
 
 ### 💻 Technical Skills
-* Programming Languages: JavaScript (ES6+), TypeScript, C++, SQL 
-* Frontend Development: React.js, Next.js, Redux/Redux-Toolkit, HTML5, CSS3, Tailwind CSS, Unit Testing (Jest)
-* Backend and Database: Node.js, Express.js, Restful APIs, JWT, MongoDB (NoSQL), PostgreSQL (SQL)
-* Development Tools and Cloud: Git, GitHub, Postman, AWS, CI/CD, Docker, Firebase, VS Code
-* AI Tools and Technologies: GitHub Copilot, Cursor, LLM APIs, LangChain, LangGraph, RAG, Vector Databases, AI Agents
+* Programming Languages: JavaScript (ES6+), TypeScript, Python, C++, SQL 
+* Frontend Development: React.js, Next.js, Redux/Redux-Toolkit, HTML5, CSS3, Tailwind CSS
+* Backend & Database: Node.js, Express.js, Restful APIs, JWT, MongoDB (NoSQL), PostgreSQL (SQL)
+* Testing & Tools: Jest, React Testing Library, Unit Testing, Postman, Vite, Jira, VS Code, Codex, Antigravity IDE
+* Cloud & DevOps: AWS (EC2, S3, ECR, ECS), Docker, CI/CD (GitHub Actions), Git, GitHub 
+* AI Tools & Technologies: GitHub Copilot, Cursor, LLM APIs, LangChain, LangGraph, RAG, Vector Databases, AI Agents
 * Core Concepts: DSA, OOPs, API Testing and Integration, CS Fundamentals
 
 ### 🏆 Achievements
-* Solved 200+ Data Structures and Algorithms problems on LeetCode and earned multiple coding badges. 
+* Solved 300+ Data Structures and Algorithms problems on LeetCode and earned multiple coding badges. 
 * Built multiple production-level React.js and Next.js applications.
-* Completed React.js and JavaScript certification from NamasteDev.
+* Certifications in React.js, JavaScript, Python, and C++.
+* Successfully completed the Certification in "AI/ML for Geodata Analysis" online course conducted by IIRS, ISRO.
 
 ---
 
